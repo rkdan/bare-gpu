@@ -9,6 +9,7 @@ dependencies = [
     "numpy>=2.4.6",
     "openai>=2.41.1",
     "pandas>=3.0.3",
+    "python-dotenv>=1.2.2",
     "scikit-learn>=1.9.0",
     "torch>=2.11.0",
 ]
